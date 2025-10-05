@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Management Team | Party on a Plate</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Chonburi&family=Georgia&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --tomato: #ff6347;
+      --orange: #ffa500;
+      --light-gray: #f2f2f2;
+      --yellow: #ffd700;
+      --black: #000000;
+      --white: #ffffff;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background-color: var(--light-gray);
+      margin: 0;
+      padding: 0;
+      color: var(--black);
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--tomato), var(--orange));
+      color: var(--white);
+      text-align: center;
+      padding: 40px 20px;
+      font-family: 'Chonburi', cursive;
+    }
+
+    h1 {
+      font-size: 3em;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: var(--white);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .team-member {
+      border-left: 8px solid var(--tomato);
+      padding-left: 15px;
+      margin-bottom: 25px;
+    }
+
+    .highlight {
+      color: var(--orange);
+      font-weight: bold;
+    }
+
+    .emphasis {
+      font-style: italic;
+      color: var(--tomato);
+    }
+
+    .underline {
+      text-decoration: underline;
+    }
+
+    .small-text {
+      font-size: 0.9em;
+      color: var(--yellow);
+    }
+
+    .large-text {
+      font-size: 1.3em;
+      color: var(--black);
+    }
+
+    ul, ol {
+      margin-left: 30px;
+    }
+
+    a {
+      color: var(--tomato);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 10px;
+      display: block;
+      margin: 20px auto;
+    }
+
+    footer {
+      text-align: center;
+      background: var(--tomato);
+      color: var(--white);
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Party on a Plate — Management Team</h1>
+    <p><span class="emphasis">Meet the people behind the flavor!</span></p>
+  </header>
+
+  <main>
+    <img src="https://images.unsplash.com/photo-1600891963937-71627a1b0078" alt="Party on a Plate Catering Team">
+
+    <p class="large-text">
+      <b>Party on a Plate</b> was founded in <span class="highlight">West Lafayette, IN</span> by 
+      <span class="underline">Abby Ledger</span> in 2012. Our team works together to make 
+      <i>every event delicious, memorable, and stress-free.</i>
+    </p>
+
+    <div class="team-member">
+      <h2>Abby Ledger — Founder & CEO</h2>
+      <p>
+        Abby started Party on a Plate with a simple mission: <span class="emphasis">the best parties deserve food everyone actually wants to eat.</span> 
+        After 15 years in professional food service, she saw an opportunity to bring quality comfort food to local events.
+      </p>
+    </div>
+
+    <div class="team-member">
+      <h2>Ryan Ledger — Operations Manager</h2>
+      <p>
+        Ryan ensures smooth event execution and oversees staff scheduling. He’s known for his <b>attention to detail</b> and for 
+        keeping every plate perfectly timed and served.
+      </p>
+    </div>
+
+    <div class="team-member">
+      <h2>Maria Torres — Head Chef</h2>
+      <p>
+        Maria’s creativity shines in every dish she designs — from our famous 
+        <span class="highlight">mac & cheese</span> to the decadent <span class="emphasis">dessert platter.</span>
+      </p>
+    </div>
+
+    <h3>Our Values</h3>
+    <ul>
+      <li><b>Quality:</b> Every dish made with care and fresh ingredients.</li>
+      <li><b>Community:</b> Supporting local events and West Lafayette families.</li>
+      <li><b>Fun:</b> Food that makes people smile!</li>
+    </ul>
+
+    <h3>Our Team Goals</h3>
+    <ol>
+      <li>Deliver consistent, high-quality catering experiences.</li>
+      <li>Expand to nearby college towns within the next 3 years.</li>
+      <li>Continue offering affordable, family-style meals for all occasions.</li>
+    </ol>
+
+    <p>
+      Learn more about our local partnerships on our 
+      <a href="https://www.purdue.edu" target="_blank">Purdue Community Page</a> or check out our 
+      <a href="./menu.pdf" download>Downloadable Menu</a>.
+    </p>
+
+    <p>
+      For questions or event bookings, contact us at 
+      <a href="mailto:info@partyonaplate.com">info@partyonaplate.com</a>.
+    </p>
+  </main>
+
+  <footer>
+    <p>Party on a Plate • West Lafayette, IN</p>
+    <p>Date Last Modified: <span id="date"></span></p>
+  </footer>
+
+  <script>
+    // Automatically updates date last modified
+    document.getElementById("date").textContent = new Date().toLocaleDateString();
+  </script>
+</body>
+</html>
